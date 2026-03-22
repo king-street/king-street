@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>King Street</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:white;
+color:#111;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 60px;
+border-bottom:1px solid #eee;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#e60023;
+letter-spacing:3px;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#111;
+font-weight:500;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+height:70vh;
+background:linear-gradient(120deg,#ff003c,#ff4da6);
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+letter-spacing:5px;
+}
+
+/* SECTIONS */
+
+.section{
+padding:80px 60px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+}
+
+.card{
+height:300px;
+border:2px solid #eee;
+border-radius:10px;
+background:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.card:hover{
+border-color:#ff0066;
+transform:scale(1.03);
+}
+
+/* PAGES */
+
+.page{
+display:none;
+padding:80px 60px;
+}
+
+.page h2{
+margin-bottom:40px;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:40px;
+margin-top:60px;
+}
+
+</style>
+
+<script>
+
+function showPage(page){
+
+document.getElementById("home").style.display="none"
+document.getElementById("collection").style.display="none"
+document.getElementById("homme").style.display="none"
+document.getElementById("femme").style.display="none"
+
+document.getElementById(page).style.display="block"
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">KING STREET</div>
+
+<nav>
+<a onclick="showPage('home')">Accueil</a>
+<a onclick="showPage('collection')">Collection</a>
+<a onclick="showPage('homme')">Homme</a>
+<a onclick="showPage('femme')">Femme</a>
+</nav>
+
+</header>
+
+
+<!-- HOME -->
+
+<div id="home">
+
+<section class="hero">
+<h1>KING STREET</h1>
+</section>
+
+<section class="section">
+
+<div class="grid">
+
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+
+</div>
+
+</section>
+
+</div>
+
+
+<!-- COLLECTION -->
+
+<div id="collection" class="page">
+
+<h2>Collection</h2>
+
+<div class="grid">
+
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+
+</div>
+
+</div>
+
+
+<!-- HOMME -->
+
+<div id="homme" class="page">
+
+<h2>Collection Homme</h2>
+
+<div class="grid">
+
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+
+</div>
+
+</div>
+
+
+<!-- FEMME -->
+
+<div id="femme" class="page">
+
+<h2>Collection Femme</h2>
+
+<div class="grid">
+
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+<div class="card"></div>
+
+</div>
+
+</div>
+
+
+<footer>
+
+<p>KING STREET</p>
+<p>Luxury Streetwear</p>
+
+</footer>
+
+<script>
+
+showPage('home')
+
+</script>
+
+</body>
+</html>
